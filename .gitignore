@@ -1,0 +1,22 @@
+# ROS 2 工作区编译产物
+build/
+install/
+log/
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# C++ 编译产物
+*.so
+*.a
+
+# 操作系统和编辑器产生的临时文件
+*~
+.DS_Store
+
+# VS Code 本地设置 (注意: 我们希望共享 .code-workspace, 但不共享本地 .vscode 文件夹)
+.vscode/
+
+# 备份文件
+*.bak
